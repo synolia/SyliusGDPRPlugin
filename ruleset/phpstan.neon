@@ -15,19 +15,3 @@ parameters:
         - identifier: missingType.iterableValue
         - identifier: missingType.generics
         # Plugin-specific ignores (with a comment explaining why) go below this line
-        # Symfony 6.4 / 7.4+ compatibility in Anonymizer: TypeInfo is not available on 6.4 and the legacy
-        # property-info getTypes() is deprecated on 7.4 and removed on 8.0, so the errors differ per Symfony version
-        -
-            path: ../src/Provider/Anonymizer.php
-            identifiers:
-                - function.alreadyNarrowedType
-                - function.impossibleType
-                - class.notFound
-                - method.notFound
-                - method.deprecated
-                - instanceof.alwaysTrue
-                - instanceof.alwaysFalse
-                - classConstant.deprecatedClass
-                - return.type
-                - argument.type
-                - argument.templateType

@@ -271,8 +271,26 @@ parameters:
 			path: ../src/Provider/Anonymizer.php
 
 		-
-			message: '#^Cannot access property \$value on mixed\.$#'
-			identifier: property.nonObject
+			message: '#^Parameter \#1 \$class of method Symfony\\Component\\PropertyInfo\\PropertyInfoExtractor\:\:getType\(\) expects class\-string, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Provider/Anonymizer.php
+
+		-
+			message: '#^Parameter \#1 \$className of static method Doctrine\\Common\\Util\\ClassUtils\:\:newReflectionClass\(\) expects class\-string, string given\.$#'
+			identifier: argument.type
+			count: 2
+			path: ../src/Provider/Anonymizer.php
+
+		-
+			message: '#^Parameter \#1 \$entity of method Synolia\\SyliusGDPRPlugin\\Provider\\Anonymizer\:\:anonymize\(\) expects object, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Provider/Anonymizer.php
+
+		-
+			message: '#^Parameter \#3 \.\.\.\$values of function sprintf expects bool\|float\|int\|string\|null, mixed given\.$#'
+			identifier: argument.type
 			count: 1
 			path: ../src/Provider/Anonymizer.php
 
