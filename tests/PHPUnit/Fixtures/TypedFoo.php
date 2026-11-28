@@ -32,4 +32,25 @@ class TypedFoo
     public $docBlockArray;
 
     public ?string $nullableString = null;
+
+    public array|string $arrayOrString = '';
+
+    public int|bool $intOrBool = 0;
+
+    public float|bool $floatOrBool = 0.0;
+
+    public string|bool $stringOrBool = '';
+
+    public ?array $nullableArray = null;
+
+    public \Countable&\Traversable $intersection;
+
+    /** @var float */
+    public $docBlockFloat;
+
+    /** @var int|string|null */
+    public $docBlockUnion;
+
+    /** @var \ArrayObject<int, string> */
+    public $docBlockGeneric;
 }

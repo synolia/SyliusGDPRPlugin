@@ -39,5 +39,14 @@ final class AnonymizerTypeResolutionTest extends TestCase
         yield 'array' => ['array', 'array'];
         yield 'docblock array' => ['docBlockArray', 'array'];
         yield 'nullable string' => ['nullableString', 'string'];
+        yield 'array or string union' => ['arrayOrString', 'array'];
+        yield 'int or bool union' => ['intOrBool', 'int'];
+        yield 'float or bool union' => ['floatOrBool', 'float'];
+        yield 'string or bool union' => ['stringOrBool', 'string'];
+        yield 'nullable array' => ['nullableArray', 'array'];
+        yield 'intersection' => ['intersection', 'object'];
+        yield 'docblock float' => ['docBlockFloat', 'float'];
+        yield 'docblock nullable union' => ['docBlockUnion', 'string'];
+        yield 'docblock generic object' => ['docBlockGeneric', 'object'];
     }
 }
