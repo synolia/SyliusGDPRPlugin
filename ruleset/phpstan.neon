@@ -1,27 +1,22 @@
+includes:
+    - phpstan-baseline.neon
+
 parameters:
-    level: 8
+    level: max
     reportUnmatchedIgnoredErrors: false
+    treatPhpDocTypesAsCertain: false
     paths:
         - ../src
     bootstrapFiles:
-        - '../vendor/autoload.php'
+        - ../vendor/autoload.php
     excludePaths:
-        - '../vendor/'
-        - '../tests'
-        - '../src/DependencyInjection'
-        - '../src/SynoliaSyliusGDPRPlugin.php'
+        - ../tests
     ignoreErrors:
         - identifier: missingType.iterableValue
         - identifier: missingType.generics
-        - '#Parameter \#1 \$className of static method Doctrine\\Common\\Util\\ClassUtils::newReflectionClass\(\) expects class-string, string given.#'
-        - '#Variable method call on object.#'
-        - '#Variable method call on mixed.#'
-        - '#Variable method call on object.#'
-        - '#Call to an undefined method Faker\\UniqueGenerator::format\(\).#'
-        - "#^Call to an undefined method Symfony\\\\Component\\\\HttpFoundation\\\\Session\\\\SessionInterface\\:\\:getFlashBag\\(\\)\\.$#"
-        - '#.*Laminas\\Stdlib\\PriorityQueue*.#'
-        - '#Call to an undefined method Faker\\UniqueGenerator::format\(\).#'
-        # Symfony 6.4 / 7.4+ compatibility in Anonymizer (TypeInfo is not available on 6.4, legacy getTypes() removed in 8.0)
+        # Plugin-specific ignores (with a comment explaining why) go below this line
+        # Symfony 6.4 / 7.4+ compatibility in Anonymizer: TypeInfo is not available on 6.4 and the legacy
+        # property-info getTypes() is deprecated on 7.4 and removed on 8.0, so the errors differ per Symfony version
         -
             path: ../src/Provider/Anonymizer.php
             identifiers:

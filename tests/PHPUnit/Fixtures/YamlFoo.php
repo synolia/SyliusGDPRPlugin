@@ -6,8 +6,6 @@ namespace Tests\Synolia\SyliusGDPRPlugin\PHPUnit\Fixtures;
 
 class YamlFoo
 {
-    private int $id;
-
     public $email = '';
 
     public $value;
@@ -21,6 +19,8 @@ class YamlFoo
     public $bar;
 
     public $dynamicValue;
+
+    private int $id;
 
     public function getId(): int
     {

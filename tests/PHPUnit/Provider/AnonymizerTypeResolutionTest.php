@@ -4,15 +4,14 @@ declare(strict_types=1);
 
 namespace Tests\Synolia\SyliusGDPRPlugin\PHPUnit\Provider;
 
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Synolia\SyliusGDPRPlugin\Provider\Anonymizer;
 use Tests\Synolia\SyliusGDPRPlugin\PHPUnit\Fixtures\TypedFoo;
 
 final class AnonymizerTypeResolutionTest extends TestCase
 {
-    /**
-     * @dataProvider propertyTypesProvider
-     */
+    #[DataProvider('propertyTypesProvider')]
     public function testGetBuiltinType(string $property, string $expectedType): void
     {
         $reflection = new \ReflectionClass(Anonymizer::class);

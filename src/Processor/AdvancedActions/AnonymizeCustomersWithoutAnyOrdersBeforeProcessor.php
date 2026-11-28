@@ -53,6 +53,11 @@ class AnonymizeCustomersWithoutAnyOrdersBeforeProcessor implements AdvancedActio
         $this->requestStack->getSession()->getFlashBag()->add('success', sprintf('%d customers anonymized.', $this->anonymizerProcessor->getAnonymizedEntityCount()));
     }
 
+    public function getFormTypesClass(): array
+    {
+        return [AnonymizeCustomersWithoutAnyOrdersBeforeType::class];
+    }
+
     private function removeNoneEligibleCustomers(array &$customers): array
     {
         /** @var CustomerInterface $customer */
@@ -69,10 +74,5 @@ class AnonymizeCustomersWithoutAnyOrdersBeforeProcessor implements AdvancedActio
         }
 
         return $customers;
-    }
-
-    public function getFormTypesClass(): array
-    {
-        return [AnonymizeCustomersWithoutAnyOrdersBeforeType::class];
     }
 }
