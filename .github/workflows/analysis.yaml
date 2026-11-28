@@ -21,7 +21,7 @@ jobs:
                 # Lowest, intermediate and highest supported stacks (Symfony 8 requires PHP >= 8.4)
                 include:
                     - { php: '8.2', symfony: '7.4.*' }
-                    - { php: '8.4', symfony: '8.0.*' }
+                    - { php: '8.4', symfony: '8.1.*' }
                     - { php: '8.6', symfony: '8.1.*' }
         env:
             APP_ENV: test
