@@ -1,11 +1,17 @@
-vendor/
-node_modules
-.phpunit.result.cache
-composer.lock
-
+/vendor/
+/node_modules
+/composer.lock
 /var/
+
+/etc/build/*
+!/etc/build/.gitignore
+
+/.phpunit.result.cache
+/phpunit.xml
+/phpspec.yml
+
 /tests/TestApplication/.env.local
 /tests/TestApplication/.env.*.local
 
 # JetBrains IDE
-.idea/
+/.idea/
