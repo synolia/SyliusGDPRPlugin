@@ -37,6 +37,11 @@ final readonly class ArrayLoader implements LoaderInterface
         return $attributeMetaDataCollection;
     }
 
+    public static function getDefaultPriority(): int
+    {
+        return self::PRIORITY;
+    }
+
     private function getMapping(array $mapping, string $className): ?string
     {
         if (array_key_exists($className, $mapping)) {
@@ -73,10 +78,5 @@ final readonly class ArrayLoader implements LoaderInterface
         }
 
         return $attributeMetaDataCollection;
-    }
-
-    public static function getDefaultPriority(): int
-    {
-        return self::PRIORITY;
     }
 }

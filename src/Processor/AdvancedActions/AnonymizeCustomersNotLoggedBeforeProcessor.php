@@ -49,6 +49,11 @@ class AnonymizeCustomersNotLoggedBeforeProcessor implements AdvancedActionsFormD
         $this->requestStack->getSession()->getFlashBag()->add('success', sprintf('%d customers anonymized.', $this->anonymizerProcessor->getAnonymizedEntityCount()));
     }
 
+    public function getFormTypesClass(): array
+    {
+        return [\Synolia\SyliusGDPRPlugin\Form\Type\Actions\AnonymizeCustomersNotLoggedBeforeType::class];
+    }
+
     private function getCustomersFromShopUsers(array $shopUsers): array
     {
         $customers = [];
@@ -64,10 +69,5 @@ class AnonymizeCustomersNotLoggedBeforeProcessor implements AdvancedActionsFormD
         }
 
         return $customers;
-    }
-
-    public function getFormTypesClass(): array
-    {
-        return [\Synolia\SyliusGDPRPlugin\Form\Type\Actions\AnonymizeCustomersNotLoggedBeforeType::class];
     }
 }

@@ -8,16 +8,16 @@ grumphp:
         jsonlint:
             detect_key_conflicts: true
         phplint:
-            exclude: ['vendor', 'var/*']
+            exclude: ['vendor', 'var']
             triggered_by: ['php']
-        phpmd:
-            ruleset: ["ruleset/.php_md.xml"]
+        phpmd3:
+            ruleset: ['ruleset/.php_md.xml']
         phpstan:
             level: ~
-            configuration: "ruleset/phpstan.neon"
+            configuration: 'ruleset/phpstan.neon'
             use_grumphp_paths: false
-        xmllint: ~
-        yamllint: ~
+        yamllint:
+            parse_custom_tags: true
         ecs:
             config: 'ruleset/ecs.php'
             no-progress-bar: true
@@ -27,7 +27,7 @@ grumphp:
         phpmnd:
             directory: src
         phpcs:
-            standard: "ruleset"
+            standard: 'ruleset'
             warning_severity: 0
             whitelist_patterns:
                 - 'src'
