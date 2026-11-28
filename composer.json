@@ -11,10 +11,10 @@
     ],
     "license": "EUPL-1.2",
     "require": {
-        "php": "^8.3",
+        "php": "^8.2",
         "phpdocumentor/reflection-docblock": "^5.3",
         "sylius/sylius": "^2.2.13",
-        "symfony/property-info": "^6.4|^7.4|^8.0"
+        "symfony/property-info": "^7.4 || ^8.0"
     },
     "require-dev": {
         "php-parallel-lint/php-parallel-lint": "^1.4",
@@ -30,9 +30,9 @@
         "rector/rector": "^2.0",
         "squizlabs/php_codesniffer": "^3.11",
         "sylius-labs/coding-standard": "^4.3",
-        "sylius/test-application": "^2.2.0@alpha",
-        "symfony/browser-kit": "^6.4|^7.4|^8.0",
-        "symfony/css-selector": "^6.4|^7.4|^8.0"
+        "sylius/test-application": "^2.2@alpha",
+        "symfony/browser-kit": "^7.4 || ^8.0",
+        "symfony/css-selector": "^7.4 || ^8.0"
     },
     "config": {
         "sort-packages": true,
