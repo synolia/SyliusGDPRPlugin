@@ -7,7 +7,6 @@ parameters:
         - '../vendor/autoload.php'
     excludePaths:
         - '../vendor/'
-        - '../bin'
         - '../tests'
         - '../src/DependencyInjection'
         - '../src/SynoliaSyliusGDPRPlugin.php'
