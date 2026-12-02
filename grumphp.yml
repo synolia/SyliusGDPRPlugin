@@ -22,7 +22,7 @@ grumphp:
             config: 'ruleset/ecs.php'
             no-progress-bar: true
         twigcs:
-            path: 'src/Resources/views/'
+            path: 'templates/'
             severity: error
         phpmnd:
             directory: src
