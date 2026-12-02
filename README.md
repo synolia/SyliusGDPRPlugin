@@ -46,14 +46,14 @@ Help your Sylius store comply with the GDPR: anonymize customers and export thei
 
     ```yaml
     imports:
-        - { resource: "@SynoliaSyliusGDPRPlugin/Resources/config/app/config.yaml" }
+        - { resource: "@SynoliaSyliusGDPRPlugin/config/config.yaml" }
     ```
 
 4. Import the admin routes in `config/routes/synolia_sylius_gdpr.yaml`:
 
     ```yaml
     synolia_gdpr:
-        resource: "@SynoliaSyliusGDPRPlugin/Resources/config/routes.yaml"
+        resource: "@SynoliaSyliusGDPRPlugin/config/routes.yaml"
         prefix: '/%sylius_admin.path_name%'
     ```
 
@@ -68,7 +68,7 @@ Help your Sylius store comply with the GDPR: anonymize customers and export thei
 ### Default mappings
 
 The plugin ships with mappings for the Sylius `Customer`, `ShopUser`, `Address`, `Order` and `Payment` entities:
-see [`src/Resources/config/mappings`](src/Resources/config/mappings).
+see [`config/mappings`](config/mappings).
 
 ### Custom mappings
 
@@ -150,7 +150,7 @@ php bin/console synolia:gdpr:anonymize --entity='Sylius\Component\Core\Model\Cus
 
 The export serializes the customer with the `synolia:gdpr:customer_data` serialization group
 (`Synolia\SyliusGDPRPlugin\Enum\GDPRSerializationKeyEnum::CUSTOMER_DATA`).
-See the default configuration in [`src/Resources/config/serialization`](src/Resources/config/serialization).
+See the default configuration in [`config/serialization`](config/serialization).
 
 To export more data, add this group to your own [serialization mapping](https://symfony.com/doc/current/serializer.html#using-serialization-groups-attributes),
 for example with an attribute:
