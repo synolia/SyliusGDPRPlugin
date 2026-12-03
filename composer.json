@@ -52,6 +52,7 @@
     },
     "autoload-dev": {
         "psr-4": {
+            "Tests\\Synolia\\SyliusGDPRPlugin\\TestApplication\\": "tests/TestApplication/src/",
             "Tests\\Synolia\\SyliusGDPRPlugin\\": "tests/"
         }
     },
