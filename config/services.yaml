@@ -5,5 +5,5 @@ services:
         public: false
 
     Synolia\SyliusGDPRPlugin\:
-        resource: '../../*'
-        exclude: '../../{SynoliaSyliusGDPRPlugin.php}'
+        resource: '../src/*'
+        exclude: '../src/{SynoliaSyliusGDPRPlugin.php}'

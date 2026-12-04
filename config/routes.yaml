@@ -1,5 +1,5 @@
 controllers:
     resource:
-        path: ../../Controller/
+        path: ../src/Controller/
         namespace: Synolia\SyliusGDPRPlugin\Controller
     type: attribute

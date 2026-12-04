@@ -17,6 +17,7 @@ use Symfony\Component\PropertyInfo\PropertyInfoExtractor;
 use Symfony\Component\TypeInfo\Type as TypeInfoType;
 use Symfony\Component\TypeInfo\Type\CompositeTypeInterface;
 use Symfony\Component\TypeInfo\Type\WrappingTypeInterface;
+use Symfony\Component\TypeInfo\TypeIdentifier;
 use Symfony\Contracts\EventDispatcher\EventDispatcherInterface;
 use Synolia\SyliusGDPRPlugin\Event\AfterAnonymize;
 use Synolia\SyliusGDPRPlugin\Event\BeforeAnonymize;
@@ -171,18 +172,6 @@ final readonly class Anonymizer implements AnonymizerInterface
     private function getBuiltinType(string $className, string $propertyName): string
     {
         $propertyExtractor = new PropertyInfoExtractor([], [new PhpDocExtractor(), new ReflectionExtractor()]);
-
-        // Symfony 6.4 does not have the TypeInfo based "getType()" method
-        if (!method_exists($propertyExtractor, 'getType')) {
-            /** @var array<int, \Symfony\Component\PropertyInfo\Type>|null $types */
-            $types = $propertyExtractor->getTypes($className, $propertyName);
-
-            return $this->resolveUnionType(array_map(
-                static fn (\Symfony\Component\PropertyInfo\Type $type): string => $type->getBuiltinType(),
-                $types ?? [],
-            ));
-        }
-
         $type = $propertyExtractor->getType($className, $propertyName);
 
         return $type instanceof TypeInfoType ? $this->resolveTypeIdentifier($type) : 'string';
@@ -220,7 +209,9 @@ final readonly class Anonymizer implements AnonymizerInterface
             ));
         }
 
-        return method_exists($type, 'getTypeIdentifier') ? $type->getTypeIdentifier()->value : 'string';
+        $typeIdentifier = method_exists($type, 'getTypeIdentifier') ? $type->getTypeIdentifier() : null;
+
+        return $typeIdentifier instanceof TypeIdentifier ? $typeIdentifier->value : 'string';
     }
 
     private function setUniqueValue(

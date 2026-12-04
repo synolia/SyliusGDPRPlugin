@@ -21,11 +21,12 @@ Help your Sylius store comply with the GDPR: anonymize customers and export thei
 
 ## Requirements
 
-|         | Version                   |
-|:--------|:--------------------------|
-| PHP     | ^8.3 (8.4+ for Symfony 8) |
-| Sylius  | ^2.2.13                   |
-| Symfony | ^6.4 \| ^7.4 \| ^8.0      |
+|         | Version                                            |
+|:--------|:---------------------------------------------------|
+| PHP     | ^8.3 (8.4+ for Symfony 8)                          |
+| Sylius  | ^2.2.13                                            |
+| Symfony | ^7.4 \|\| ^8.0 (Symfony 8 requires Sylius 2.3)     |
+| Node    | 22, 24 or 26 (Sylius 2.3 requires ^22.13 or >= 24) |
 
 ## Installation
 
@@ -45,14 +46,14 @@ Help your Sylius store comply with the GDPR: anonymize customers and export thei
 
     ```yaml
     imports:
-        - { resource: "@SynoliaSyliusGDPRPlugin/Resources/config/app/config.yaml" }
+        - { resource: "@SynoliaSyliusGDPRPlugin/config/config.yaml" }
     ```
 
 4. Import the admin routes in `config/routes/synolia_sylius_gdpr.yaml`:
 
     ```yaml
     synolia_gdpr:
-        resource: "@SynoliaSyliusGDPRPlugin/Resources/config/routes.yaml"
+        resource: "@SynoliaSyliusGDPRPlugin/config/routes.yaml"
         prefix: '/%sylius_admin.path_name%'
     ```
 
@@ -67,7 +68,7 @@ Help your Sylius store comply with the GDPR: anonymize customers and export thei
 ### Default mappings
 
 The plugin ships with mappings for the Sylius `Customer`, `ShopUser`, `Address`, `Order` and `Payment` entities:
-see [`src/Resources/config/mappings`](src/Resources/config/mappings).
+see [`config/mappings`](config/mappings).
 
 ### Custom mappings
 
@@ -149,7 +150,7 @@ php bin/console synolia:gdpr:anonymize --entity='Sylius\Component\Core\Model\Cus
 
 The export serializes the customer with the `synolia:gdpr:customer_data` serialization group
 (`Synolia\SyliusGDPRPlugin\Enum\GDPRSerializationKeyEnum::CUSTOMER_DATA`).
-See the default configuration in [`src/Resources/config/serialization`](src/Resources/config/serialization).
+See the default configuration in [`config/serialization`](config/serialization).
 
 To export more data, add this group to your own [serialization mapping](https://symfony.com/doc/current/serializer.html#using-serialization-groups-attributes),
 for example with an attribute:
@@ -201,7 +202,7 @@ See [`AnonymizeCustomersNotLoggedBeforeProcessor`](src/Processor/AdvancedActions
 The plugin is developed and tested with the [Sylius Test Application](https://github.com/Sylius/TestApplication):
 
 ```shell
-make install    # optionally: make install -e SYLIUS_VERSION=2.2.0 SYMFONY_VERSION=6.4
+make install    # optionally: make install -e SYLIUS_VERSION=2.3.0 SYMFONY_VERSION=8.1
 make phpunit
 make serve      # or: APP_ENV=test symfony server:start -d
 ```

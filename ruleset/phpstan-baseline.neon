@@ -1,0 +1,367 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Call to an undefined method Symfony\\Component\\HttpFoundation\\Session\\SessionInterface\:\:getFlashBag\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: ../src/Controller/AdvancedActionsController.php
+
+		-
+			message: '#^Cannot call method add\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: ../src/Controller/AdvancedActionsController.php
+
+		-
+			message: '#^Cannot cast mixed to string\.$#'
+			identifier: cast.string
+			count: 1
+			path: ../src/Controller/AdvancedActionsController.php
+
+		-
+			message: '#^Parameter \#1 \$formTypeClass of method Synolia\\SyliusGDPRPlugin\\Processor\\AdvancedActions\\CompositeAdvancedActionsFormDataProcessor\:\:process\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Controller/AdvancedActionsController.php
+
+		-
+			message: '#^Parameter \#1 \$type of method Symfony\\Bundle\\FrameworkBundle\\Controller\\AbstractController\:\:createForm\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Controller/AdvancedActionsController.php
+
+		-
+			message: '#^Call to an undefined method Symfony\\Component\\HttpFoundation\\Session\\SessionInterface\:\:getFlashBag\(\)\.$#'
+			identifier: method.notFound
+			count: 2
+			path: ../src/Controller/AnonymizationController.php
+
+		-
+			message: '#^Cannot call method add\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 2
+			path: ../src/Controller/AnonymizationController.php
+
+		-
+			message: '#^Argument of an invalid type mixed supplied for foreach, only iterables are supported\.$#'
+			identifier: foreach.nonIterable
+			count: 1
+			path: ../src/DependencyInjection/SynoliaSyliusGDPRExtension.php
+
+		-
+			message: '#^Binary operation "\." between ''The directory '' and mixed results in an error\.$#'
+			identifier: binaryOp.invalid
+			count: 1
+			path: ../src/DependencyInjection/SynoliaSyliusGDPRExtension.php
+
+		-
+			message: '#^Cannot access offset ''mappings'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/DependencyInjection/SynoliaSyliusGDPRExtension.php
+
+		-
+			message: '#^Cannot access offset ''paths'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/DependencyInjection/SynoliaSyliusGDPRExtension.php
+
+		-
+			message: '#^Method Synolia\\SyliusGDPRPlugin\\DependencyInjection\\SynoliaSyliusGDPRExtension\:\:mergeConfig\(\) should return array\<string, array\> but returns array\<mixed\>\.$#'
+			identifier: return.type
+			count: 1
+			path: ../src/DependencyInjection/SynoliaSyliusGDPRExtension.php
+
+		-
+			message: '#^Method Synolia\\SyliusGDPRPlugin\\DependencyInjection\\SynoliaSyliusGDPRExtension\:\:validateYamlParse\(\) has parameter \$filePath with no type specified\.$#'
+			identifier: missingType.parameter
+			count: 1
+			path: ../src/DependencyInjection/SynoliaSyliusGDPRExtension.php
+
+		-
+			message: '#^Parameter \#1 \$base of static method Synolia\\SyliusGDPRPlugin\\DependencyInjection\\SynoliaSyliusGDPRExtension\:\:mergeConfig\(\) expects array\<mixed\>, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/DependencyInjection/SynoliaSyliusGDPRExtension.php
+
+		-
+			message: '#^Parameter \#1 \$config of method Synolia\\SyliusGDPRPlugin\\DependencyInjection\\SynoliaSyliusGDPRExtension\:\:retrieveMapping\(\) expects array, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/DependencyInjection/SynoliaSyliusGDPRExtension.php
+
+		-
+			message: '#^Parameter \#1 \$dirs of method Symfony\\Component\\Finder\\Finder\:\:in\(\) expects array\<string\>\|string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/DependencyInjection/SynoliaSyliusGDPRExtension.php
+
+		-
+			message: '#^Parameter \#1 \$filename of function file_exists expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/DependencyInjection/SynoliaSyliusGDPRExtension.php
+
+		-
+			message: '#^Parameter \#1 \$filename of function is_dir expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/DependencyInjection/SynoliaSyliusGDPRExtension.php
+
+		-
+			message: '#^Parameter \#2 \$disableDefaultMappings of method Synolia\\SyliusGDPRPlugin\\DependencyInjection\\SynoliaSyliusGDPRExtension\:\:retrieveMappings\(\) expects bool, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/DependencyInjection/SynoliaSyliusGDPRExtension.php
+
+		-
+			message: '#^Parameter \#2 \$replacement of static method Synolia\\SyliusGDPRPlugin\\DependencyInjection\\SynoliaSyliusGDPRExtension\:\:mergeConfig\(\) expects array\<mixed\>, mixed given\.$#'
+			identifier: argument.type
+			count: 2
+			path: ../src/DependencyInjection/SynoliaSyliusGDPRExtension.php
+
+		-
+			message: '#^Argument of an invalid type mixed supplied for foreach, only iterables are supported\.$#'
+			identifier: foreach.nonIterable
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Cannot access offset ''args'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Cannot access offset ''faker'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Cannot access offset ''prefix'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Cannot access offset ''properties'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Cannot access offset ''unique'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Cannot access offset ''value'' on mixed\.$#'
+			identifier: offsetAccess.nonOffsetAccessible
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Parameter \#1 \$className of static method Doctrine\\Common\\Util\\ClassUtils\:\:newReflectionClass\(\) expects class\-string, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Parameter \#1 \$faker of class Synolia\\SyliusGDPRPlugin\\Loader\\Mapping\\AttributeMetaData constructor expects string\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Parameter \#1 \$mapping of method Synolia\\SyliusGDPRPlugin\\Loader\\ArrayLoader\:\:assignAttributeMetaDataCollection\(\) expects array, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Parameter \#1 \$mapping of method Synolia\\SyliusGDPRPlugin\\Loader\\ArrayLoader\:\:getMapping\(\) expects array, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Parameter \#1 \$property of method Synolia\\SyliusGDPRPlugin\\Loader\\Mapping\\AttributeMetadataCollection\:\:add\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 2
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Parameter \#2 \$args of class Synolia\\SyliusGDPRPlugin\\Loader\\Mapping\\AttributeMetaData constructor expects array, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Parameter \#3 \$unique of class Synolia\\SyliusGDPRPlugin\\Loader\\Mapping\\AttributeMetaData constructor expects bool, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Parameter \#4 \$prefix of class Synolia\\SyliusGDPRPlugin\\Loader\\Mapping\\AttributeMetaData constructor expects int\|string\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Parameter \#5 \$value of class Synolia\\SyliusGDPRPlugin\\Loader\\Mapping\\AttributeMetaData constructor expects array\|bool\|int\|string\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Loader/ArrayLoader.php
+
+		-
+			message: '#^Parameter \#1 \$className of static method Doctrine\\Common\\Util\\ClassUtils\:\:newReflectionClass\(\) expects class\-string, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Loader/AttributeLoader.php
+
+		-
+			message: '#^Property Synolia\\SyliusGDPRPlugin\\Loader\\Mapping\\AttributeMetadataCollection\:\:\$elements \(array\<string, Synolia\\SyliusGDPRPlugin\\Loader\\Mapping\\AttributeMetaDataInterface\|null\>\) does not accept array\<Synolia\\SyliusGDPRPlugin\\Loader\\Mapping\\AttributeMetaDataInterface\>\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: ../src/Loader/Mapping/AttributeMetadataCollection.php
+
+		-
+			message: '#^Call to an undefined method Symfony\\Component\\HttpFoundation\\Session\\SessionInterface\:\:getFlashBag\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: ../src/Processor/AdvancedActions/AnonymizeCustomersNotLoggedBeforeProcessor.php
+
+		-
+			message: '#^Cannot call method add\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: ../src/Processor/AdvancedActions/AnonymizeCustomersNotLoggedBeforeProcessor.php
+
+		-
+			message: '#^Call to an undefined method Symfony\\Component\\HttpFoundation\\Session\\SessionInterface\:\:getFlashBag\(\)\.$#'
+			identifier: method.notFound
+			count: 1
+			path: ../src/Processor/AdvancedActions/AnonymizeCustomersWithoutAnyOrdersBeforeProcessor.php
+
+		-
+			message: '#^Cannot call method add\(\) on mixed\.$#'
+			identifier: method.nonObject
+			count: 1
+			path: ../src/Processor/AdvancedActions/AnonymizeCustomersWithoutAnyOrdersBeforeProcessor.php
+
+		-
+			message: '#^Parameter \#1 \$customers of method Synolia\\SyliusGDPRPlugin\\Processor\\AdvancedActions\\AnonymizeCustomersWithoutAnyOrdersBeforeProcessor\:\:removeNoneEligibleCustomers\(\) expects array, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Processor/AdvancedActions/AnonymizeCustomersWithoutAnyOrdersBeforeProcessor.php
+
+		-
+			message: '#^Parameter \#1 \$entity of method Synolia\\SyliusGDPRPlugin\\Processor\\AnonymizerProcessor\:\:anonymizeEntity\(\) expects object, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Processor/AnonymizerProcessor.php
+
+		-
+			message: '#^Argument of an invalid type mixed supplied for foreach, only iterables are supported\.$#'
+			identifier: foreach.nonIterable
+			count: 1
+			path: ../src/Provider/Anonymizer.php
+
+		-
+			message: '#^Parameter \#1 \$class of method Symfony\\Component\\PropertyInfo\\PropertyInfoExtractor\:\:getType\(\) expects class\-string, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Provider/Anonymizer.php
+
+		-
+			message: '#^Parameter \#1 \$className of static method Doctrine\\Common\\Util\\ClassUtils\:\:newReflectionClass\(\) expects class\-string, string given\.$#'
+			identifier: argument.type
+			count: 2
+			path: ../src/Provider/Anonymizer.php
+
+		-
+			message: '#^Parameter \#1 \$entity of method Synolia\\SyliusGDPRPlugin\\Provider\\Anonymizer\:\:anonymize\(\) expects object, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Provider/Anonymizer.php
+
+		-
+			message: '#^Parameter \#3 \.\.\.\$values of function sprintf expects bool\|float\|int\|string\|null, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Provider/Anonymizer.php
+
+		-
+			message: '#^Variable method call on object\.$#'
+			identifier: method.dynamicName
+			count: 5
+			path: ../src/Provider/Anonymizer.php
+
+		-
+			message: '#^Method Synolia\\SyliusGDPRPlugin\\Twig\\GdprExtension\:\:hasPermission\(\) should return bool but returns mixed\.$#'
+			identifier: return.type
+			count: 1
+			path: ../src/Twig/GdprExtension.php
+
+		-
+			message: '#^Argument of an invalid type mixed supplied for foreach, only iterables are supported\.$#'
+			identifier: foreach.nonIterable
+			count: 1
+			path: ../src/Validator/ArrayMappingValidator.php
+
+		-
+			message: '#^Parameter \#1 \$array of function array_keys expects array, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Validator/ArrayMappingValidator.php
+
+		-
+			message: '#^Parameter \#1 \$className of static method Doctrine\\Common\\Util\\ClassUtils\:\:newReflectionClass\(\) expects class\-string, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Validator/ArrayMappingValidator.php
+
+		-
+			message: '#^Parameter \#1 \$options of method Synolia\\SyliusGDPRPlugin\\Validator\\ArrayMappingValidator\:\:checkPropertyOptions\(\) expects array, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Validator/ArrayMappingValidator.php
+
+		-
+			message: '#^Parameter \#1 \$format of method Faker\\Generator\:\:getFormatter\(\) expects string, mixed given\.$#'
+			identifier: argument.type
+			count: 1
+			path: ../src/Validator/FakerOptionsValidator.php
+
+		-
+			message: '#^Property Synolia\\SyliusGDPRPlugin\\Validator\\FakerOptionsValidator\:\:\$args \(array\) does not accept mixed\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: ../src/Validator/FakerOptionsValidator.php
+
+		-
+			message: '#^Property Synolia\\SyliusGDPRPlugin\\Validator\\FakerOptionsValidator\:\:\$faker \(string\|null\) does not accept mixed\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: ../src/Validator/FakerOptionsValidator.php
+
+		-
+			message: '#^Property Synolia\\SyliusGDPRPlugin\\Validator\\FakerOptionsValidator\:\:\$prefix \(int\|string\|null\) does not accept mixed\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: ../src/Validator/FakerOptionsValidator.php
+
+		-
+			message: '#^Property Synolia\\SyliusGDPRPlugin\\Validator\\FakerOptionsValidator\:\:\$unique \(bool\) does not accept mixed\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: ../src/Validator/FakerOptionsValidator.php
+
+		-
+			message: '#^Property Synolia\\SyliusGDPRPlugin\\Validator\\FakerOptionsValidator\:\:\$value \(array\|int\|string\|null\) does not accept mixed\.$#'
+			identifier: assign.propertyType
+			count: 1
+			path: ../src/Validator/FakerOptionsValidator.php

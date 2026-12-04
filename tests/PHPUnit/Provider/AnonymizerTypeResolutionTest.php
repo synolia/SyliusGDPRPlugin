@@ -4,15 +4,14 @@ declare(strict_types=1);
 
 namespace Tests\Synolia\SyliusGDPRPlugin\PHPUnit\Provider;
 
+use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Synolia\SyliusGDPRPlugin\Provider\Anonymizer;
 use Tests\Synolia\SyliusGDPRPlugin\PHPUnit\Fixtures\TypedFoo;
 
 final class AnonymizerTypeResolutionTest extends TestCase
 {
-    /**
-     * @dataProvider propertyTypesProvider
-     */
+    #[DataProvider('propertyTypesProvider')]
     public function testGetBuiltinType(string $property, string $expectedType): void
     {
         $reflection = new \ReflectionClass(Anonymizer::class);
@@ -40,5 +39,14 @@ final class AnonymizerTypeResolutionTest extends TestCase
         yield 'array' => ['array', 'array'];
         yield 'docblock array' => ['docBlockArray', 'array'];
         yield 'nullable string' => ['nullableString', 'string'];
+        yield 'array or string union' => ['arrayOrString', 'array'];
+        yield 'int or bool union' => ['intOrBool', 'int'];
+        yield 'float or bool union' => ['floatOrBool', 'float'];
+        yield 'string or bool union' => ['stringOrBool', 'string'];
+        yield 'nullable array' => ['nullableArray', 'array'];
+        yield 'intersection' => ['intersection', 'object'];
+        yield 'docblock float' => ['docBlockFloat', 'float'];
+        yield 'docblock nullable union' => ['docBlockUnion', 'string'];
+        yield 'docblock generic object' => ['docBlockGeneric', 'object'];
     }
 }

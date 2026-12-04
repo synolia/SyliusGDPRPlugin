@@ -1,7 +1,6 @@
-{% if
-    sylius_plus_rbac_gdpr_has_permission("synolia_sylius_gdpr_admin_anonymize_customer") or
-    sylius_plus_rbac_gdpr_has_permission("synolia_sylius_gdpr_admin_export_customer_data")
-%}
+{% set can_anonymize = sylius_plus_rbac_gdpr_has_permission("synolia_sylius_gdpr_admin_anonymize_customer") %}
+{% set can_export = sylius_plus_rbac_gdpr_has_permission("synolia_sylius_gdpr_admin_export_customer_data") %}
+{% if can_anonymize or can_export %}
     {% set customer = hookable_metadata.context.customer %}
     <div class="card">
         <div class="card-body">
