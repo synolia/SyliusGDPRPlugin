@@ -1,8 +1,7 @@
-[![License](https://badgen.net/github/license/synolia/SyliusGDPRPlugin)](https://github.com/synolia/SyliusGDPRPlugin/blob/main/LICENSE)
-[![CI - Analysis](https://github.com/synolia/SyliusGDPRPlugin/actions/workflows/analysis.yaml/badge.svg?branch=main)](https://github.com/synolia/SyliusGDPRPlugin/actions/workflows/analysis.yaml)
-[![CI - Sylius](https://github.com/synolia/SyliusGDPRPlugin/actions/workflows/sylius.yaml/badge.svg?branch=main)](https://github.com/synolia/SyliusGDPRPlugin/actions/workflows/sylius.yaml)
-[![Version](https://badgen.net/github/tag/synolia/SyliusGDPRPlugin?label=Version)](https://packagist.org/packages/synolia/sylius-gdpr-plugin)
-[![Total Downloads](https://poser.pugx.org/synolia/sylius-gdpr-plugin/downloads)](https://packagist.org/packages/synolia/sylius-gdpr-plugin)
+[![License](https://img.shields.io/packagist/l/synolia/sylius-gdpr-plugin.svg)](https://github.com/synolia/SyliusGDPRPlugin/blob/main/LICENSE)
+[![CI](https://github.com/synolia/SyliusGDPRPlugin/actions/workflows/ci.yaml/badge.svg?branch=main)](https://github.com/synolia/SyliusGDPRPlugin/actions/workflows/ci.yaml)
+[![Version](https://img.shields.io/packagist/v/synolia/sylius-gdpr-plugin.svg)](https://packagist.org/packages/synolia/sylius-gdpr-plugin)
+[![Total Downloads](https://img.shields.io/packagist/dt/synolia/sylius-gdpr-plugin.svg)](https://packagist.org/packages/synolia/sylius-gdpr-plugin)
 
 # Sylius GDPR Plugin
 
@@ -21,12 +20,12 @@ Help your Sylius store comply with the GDPR: anonymize customers and export thei
 
 ## Requirements
 
-|         | Version                                            |
-|:--------|:---------------------------------------------------|
-| PHP     | ^8.3 (8.4+ for Symfony 8)                          |
-| Sylius  | ^2.2.13                                            |
-| Symfony | ^7.4 \|\| ^8.0 (Symfony 8 requires Sylius 2.3)     |
-| Node    | 22, 24 or 26 (Sylius 2.3 requires ^22.13 or >= 24) |
+|         | Version        |
+|:--------|:---------------|
+| PHP     | ^8.3           |
+| Sylius  | ^2.2.13        |
+| Symfony | ^7.4 \|\| ^8.0 |
+| Node    | 22, 24 or 26   |
 
 ## Installation
 
